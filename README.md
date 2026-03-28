@@ -1,2 +1,9 @@
-# Calculadora-EcoTrip-Simulador-de-Impacto-Ambiental-para-Viagens
-Calculadora EcoTrip é um simulador de impacto ambiental para viagens que estima emissão de carbono com base em transporte, distância e consumo. A ferramenta ajuda usuários a tomar decisões mais sustentáveis, oferecendo comparações e sugestões para reduzir a pegada ecológica.
+📦 Estrutura do projeto
+ecotrip-calculator/
+├── index.html       ← página principal (toda a UI)
+├── css/style.css    ← tema dark green, animações
+├── js/calculator.js ← lógica de cálculo e fatores CO₂
+├── js/ui.js         ← interações e gráficos
+├── README.md        ← documentação profissional
+├── LICENSE          ← MIT
+└── .gitignore
